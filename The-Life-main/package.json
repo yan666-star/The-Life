@@ -16,7 +16,7 @@
     "axios": "^1.16.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.0.1"
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^8.1.0"
   }
 }
